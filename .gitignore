@@ -1,0 +1,6 @@
+# Packer
+manifest.json
+packer_cache/
+
+# macOS
+.DS_Store
